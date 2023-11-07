@@ -12,7 +12,7 @@ Once theme files are placed in the directory, they will show up on the next laun
 
 ## Theme file syntax 0.2
 
-Version 0.7.0 of Supersonic introduced the theme file syntax **0.2** which supports two new color names - Hyperlink, and PageHeader. With version 0.1 theme files, hyperlinks will continue to be drawn with the Primary color.
+Version 0.7.0 of Supersonic introduced the theme file syntax **0.2** which supports two new color names - **Hyperlink**, and **PageHeader**. With version 0.1 theme files, hyperlinks will continue to be drawn with the Primary color.
 
 ## Community-supplied themes
 
