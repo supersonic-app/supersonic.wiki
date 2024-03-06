@@ -17,3 +17,39 @@ Version 0.7.0 of Supersonic introduced the theme file syntax **0.2** which suppo
 ## Community-supplied themes
 
 Feel free to edit this page to share your custom themes here!
+
+#### Breeze theme by [SnipeX_](https://github.com/SnipeXandrej)
+<details>
+  <summary>breeze.toml</summary>
+
+  ```toml
+[SupersonicTheme]
+Name = "Breeze"
+Version = "0.1"
+SupportsDark = true
+SupportsLight = true
+
+[DarkColors]
+PageBackground = "#1A1D1F"
+ListHeader = "#31363B"
+PageHeader = "#292D32"
+Background = "#31363B"
+ScrollBar = "#316D8E"
+Button = "#31363B"
+InputBackground = "#31363B"
+
+[LightColors]
+PageBackground = "#FFFFFF"
+ListHeader = "#DDE0E2"
+PageHeader = "#EFF0F1"
+Background = "#DDE0E2"
+ScrollBar = "#316D8E"
+Button = "#DDE0E2"
+InputBackground = "#DDE0E2"
+  ```
+</details>
+
+Breeze Dark                |  Breeze Light
+:-------------------------:|:-------------------------:
+![Breeze_dark](https://github.com/dweymouth/supersonic/assets/11980981/6223553e-0942-436b-9497-b33eddd044af)  |  ![Breeze_light](https://github.com/dweymouth/supersonic/assets/11980981/e0f6108f-e8b5-49bf-bf43-041927b01c97)
+
