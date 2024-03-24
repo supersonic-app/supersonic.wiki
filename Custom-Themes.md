@@ -53,3 +53,54 @@ Breeze Dark                |  Breeze Light
 :-------------------------:|:-------------------------:
 ![Breeze_dark](https://github.com/dweymouth/supersonic/assets/11980981/6223553e-0942-436b-9497-b33eddd044af)  |  ![Breeze_light](https://github.com/dweymouth/supersonic/assets/11980981/e0f6108f-e8b5-49bf-bf43-041927b01c97)
 
+#### Flexoki theme by [foldfree](https://github.com/foldfree)
+<details>
+  <summary>flexoki.toml</summary>
+
+  ```toml
+[SupersonicTheme]
+Name = "Flexoki"
+Version = "0.2"
+SupportsDark = true
+SupportsLight = true
+
+[DarkColors]
+PageBackground = "#100F0F"
+InputBackground = "#343331"
+InputBorder = "#575653"
+MenuBackground = "#343331"
+OverlayBackground = "#343331"
+Pressed = "#5E409D"
+Hyperlink = "#CECDC3"
+ListHeader = "#282726"
+PageHeader = "#343331"
+Background = "#1C1B1A"
+ScrollBar = "#403E3C"
+Button = "#403E3C"
+DisabledButton = "#1C1B1A"
+Separator = "#403E3C"
+Foreground = "#CECDC3"
+
+[LightColors]
+PageBackground = "#FFFCF0"
+InputBackground = "#E6E4D9"
+InputBorder = "#B7B5AC"
+MenuBackground = "#FFFCF0"
+OverlayBackground = "#FFFCF0"
+Pressed = "#8B7EC8"
+Hyperlink = "#100F0F"
+ListHeader = "#E6E4D9"
+PageHeader = "#DAD8CE"
+Background = "#F2F0E5"
+ScrollBar = "#CECDC3"
+Button = "#E6E4D9"
+DisabledButton = "#F2F0E5"
+Separator = "#CECDC3"
+Foreground = "#100F0F"
+```
+</details>
+
+Flexoki Dark                |  Flexoki Light
+:-------------------------:|:-------------------------:
+<img src="https://github.com/dweymouth/supersonic/assets/5303666/882be436-b2fb-43f1-81be-8da5a35354e3"/>  |  <img src="https://github.com/dweymouth/supersonic/assets/5303666/4229798e-47c1-4074-81cd-1b474876b2e8"/>
+
