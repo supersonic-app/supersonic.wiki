@@ -1,6 +1,7 @@
 Since version 0.4.0, Supersonic supports user-defined custom themes! To add custom themes, a `<themename>.toml` file must be created in the themes subdirectory of Supersonic's config directory. The path depends on the OS:
 
 * Linux: `~/.config/supersonic/themes`
+* Linux (Flatpak): `~/.var/app/io.github.dweymouth.supersonic/config/supersonic/themes`
 * Windows: `C:\Users\<yourname>\AppData\Roaming\supersonic\themes`
 * Mac OS: `~/Library/Application\ Support/supersonic/themes`
 
