@@ -198,3 +198,77 @@ Foreground = "#ffffff"
 Aqua Dark                |  Aqua Light
 :-------------------------:|:-------------------------:
 ![Aqua Dark](https://github.com/user-attachments/assets/7600775b-6487-403b-9c06-d02bc2a47fd5)|![Aqua Light](https://github.com/user-attachments/assets/c8b6fd7f-cc7e-44fb-af26-c576f596d1cc)
+
+
+#### Adwaita theme by [Tuba2](https://github.com/Tuba2)
+<details>
+  <summary>Adwaita.toml</summary>
+
+  ```toml
+[SupersonicTheme]
+Name = "Adwaita"
+Version = "0.2"
+SupportsDark = true
+SupportsLight = true
+
+[DarkColors]
+PageBackground = "#1E1E1E"
+Foreground = "#FFFFFF"
+InputBackground = "#454545"
+InputBorder = "#00000000"
+MenuBackground = "#383838"
+OverlayBackground = "#383838"
+Pressed = "#666666"
+Hyperlink = "#A5A5A5"
+ListHeader = "#242424"
+PageHeader = "#242424"
+Background = "#303030"
+ScrollBar = "#636363"
+Button = "#303030"
+DisabledButton = "#242424"
+Disabled = "#6E6E6E"
+Error = "#C01C28"
+Focus = "#4C4C4C"
+Placeholder = "#A5A5A5"
+Primary = "#78AEED"
+Hover = "#3E3E3E"
+Separator = "#00000000"
+Shadow = "0000005c"
+Success = "26A269"
+Warning = "#CD9309"
+
+[LightColors]
+PageBackground = "#FAFAFA"
+Foreground = "#000000cc"
+InputBackground = "#F0F0F0"
+InputBorder = "#00000000"
+MenuBackground = "#FAFAFA"
+OverlayBackground = "#FAFAFA"
+Pressed = "#DCDCDC"
+# Hyperlink value was originally #919191, but contrast was poor.
+# Thus I instead borrowed the foreground text color value from Libadwaita.
+Hyperlink = "#000000cc"
+ListHeader = "#FAFAFA"
+PageHeader = "#FAFAFA"
+Background = "#FFFFFF"
+ScrollBar = "#D5D5D5"
+Button = "#FFFFFF"
+DisabledButton = "#FAFAFA"
+Disabled = "#C2C2C2"
+Error = "#E01B24"
+Focus = "#D8D8D8"
+Placeholder = "#919191"
+Primary = "#1C71D8"
+# Hover value was originally #F1F1F1, but contrast was poor.
+# Thus I instead borrowed the search bar background color value from Tab View in Adwaita Demo.
+Hover = "#E6E6E6"
+Separator = "#00000000"
+Shadow = "0000001f"
+Success = "2EC27E"
+Warning = "#E5A50A"
+```
+</details>
+
+Adwaita Dark                |  Adwaita Light
+:-------------------------:|:-------------------------:
+![Adwaita_dark](https://github.com/user-attachments/assets/17689507-9209-459a-9808-5fb321641841)|![Adwaita_light](https://github.com/user-attachments/assets/353f26d2-2196-4ca6-ad4d-6973309ca8c0)
