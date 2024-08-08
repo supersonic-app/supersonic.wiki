@@ -145,3 +145,56 @@ Pressed = "#5E81AC"
 Nord Dark                |  Nord Light
 :-------------------------:|:-------------------------:  
 ![Nord Dark](https://github.com/dweymouth/supersonic/assets/51942756/200bc460-cc18-4795-8211-3e128d19165b) | ![Nord Light](https://github.com/dweymouth/supersonic/assets/51942756/45d43eba-b94a-45a5-b0a7-bccaa14b6841)
+
+
+#### Aqua theme by [Masterlocker](https://github.com/masterlocker)
+<details>
+  <summary>aqua.toml</summary>
+
+  ```toml
+[SupersonicTheme]
+Name = "Aqua"
+Version = "0.2"
+SupportsDark = true
+SupportsLight = true
+
+[DarkColors]
+PageBackground = "#0f3c3e"
+InputBackground = "#3b658d"
+InputBorder = "#56a1a9"
+MenuBackground = "#000000"
+OverlayBackground = "#000000"
+Pressed = "#5E409D"
+Hyperlink = "#0f9361"
+ListHeader = "#00838a"
+PageHeader = "#00494d"
+Background = "#104c4f"
+ScrollBar = "#F3F3F3"
+Button = "#16415f"
+DisabledButton = "#1C1B1A"
+Separator = "#403E3C"
+Foreground = "#00e5ff"
+
+[LightColors]
+
+PageBackground = "#0990ae"
+InputBackground = "#3b658d"
+InputBorder = "#56a1a9"
+MenuBackground = "#3ca9d3"
+OverlayBackground = "#3ca9d3"
+Pressed = "#6a47b4"
+Hyperlink = "#1241db"
+ListHeader = "#03a5ae"
+PageHeader = "#09a3bf"
+Background = "#0989c1"
+ScrollBar = "#F3F3F3"
+Button = "#0162b9"
+DisabledButton = "#06426e"
+Separator = "#615e5a"
+Foreground = "#ffffff"
+```
+</details>
+
+Aqua Dark                |  Aqua Light
+:-------------------------:|:-------------------------:
+![Aqua Dark](https://github.com/user-attachments/assets/7600775b-6487-403b-9c06-d02bc2a47fd5)|![Aqua Light](https://github.com/user-attachments/assets/c8b6fd7f-cc7e-44fb-af26-c576f596d1cc)
