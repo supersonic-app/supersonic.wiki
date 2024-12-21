@@ -10,6 +10,6 @@ Supersonic supports several keyboard shortcuts. Below is a list of the currently
 - Space - (when nothing has focus) Play/Pause
 - Ctrl+[1-7] - activate the nth navigation button (e.g. Ctrl+3 goes to Albums page)
 - (in text fields) Ctrl+A/X/C/V, home, end, etc (select all, cut, copy, paste, etc)
-- Up, Down arrows - scroll a list or grid view
+- Up, Down arrows, Page Up + PageDown - scroll a list or grid view
 - Mouse buttons 4 and 5 - navigate back and forward
 - Cmd+, - on MacOS, show settings dialog
