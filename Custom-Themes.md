@@ -272,3 +272,52 @@ Warning = "#E5A50A"
 Adwaita Dark                |  Adwaita Light
 :-------------------------:|:-------------------------:
 ![Adwaita_dark](https://github.com/user-attachments/assets/17689507-9209-459a-9808-5fb321641841)|![Adwaita_light](https://github.com/user-attachments/assets/353f26d2-2196-4ca6-ad4d-6973309ca8c0)
+
+
+#### Sway theme by [laristein007](https://github.com/laristein007)
+<details>
+  <summary>sway.toml</summary>
+
+  ```toml
+[SupersonicTheme]
+Name = "Sway"
+Version = "0.2"
+SupportsDark = true
+SupportsLight = true
+
+[DarkColors]
+#PageBackground = "#100F0F"
+PageBackground = "#000000"
+InputBackground = "#181818"
+InputBorder = "#575653"
+MenuBackground = "#181818"
+OverlayBackground = "#141414"
+Pressed = "#181818"
+Hyperlink = "#00bfff"
+ListHeader = "#000000"
+PageHeader = "#181818"
+Background = "#121212"
+ScrollBar = "#403E3C"
+Button = "#222222"
+DisabledButton = "#141414"
+Separator = "#403E3C"
+Foreground = '#f9f9f9'
+
+[LightColors]
+PageBackground = "#ffffff"
+InputBackground = "#e5e5e5"
+InputBorder = "#dde0e2"
+MenuBackground = "#cccccc"
+OverlayBackground = "#ffffff"
+Pressed = "#999999"
+Hyperlink = "#1e90ff" #Album, artist name, etc
+ListHeader = "#ffffff"
+PageHeader = "#ffffff"
+Background = "#ffffff"
+ScrollBar = "#999999"
+Button = "#e5e5e5"
+DisabledButton = "#999999"
+Separator = "#e5e5e5"
+Foreground = '#191919' #Text, and UI elements
+  ```
+</details>
