@@ -321,3 +321,8 @@ Separator = "#e5e5e5"
 Foreground = '#191919' #Text, and UI elements
   ```
 </details>
+
+Sway Dark                |  Sway Light
+:-------------------------:|:-------------------------:
+![sway-dark](https://github.com/user-attachments/assets/753706bb-c121-4bc3-b1f3-05c8a8b183de)|![sway-light](https://github.com/user-attachments/assets/d38d68a1-39e0-401d-a036-4d797f45e571)
+
