@@ -326,3 +326,40 @@ Sway Dark                |  Sway Light
 :-------------------------:|:-------------------------:
 ![sway-dark](https://github.com/user-attachments/assets/753706bb-c121-4bc3-b1f3-05c8a8b183de)|![sway-light](https://github.com/user-attachments/assets/d38d68a1-39e0-401d-a036-4d797f45e571)
 
+
+#### AMOLED theme by [qizzle](https://github.com/qizzle)
+<details>
+  <summary>amoled.toml</summary>
+
+  ```toml
+[SupersonicTheme]
+Name = "AMOLED"
+Version = "0.2"
+SupportsDark = true
+SupportsLight = false
+
+[DarkColors]
+PageBackground = "#000000"
+InputBackground = "#000000"
+InputBorder = "#FFFFFF1A"
+MenuBackground = "#000000"
+OverlayBackground = "#000000"
+Pressed = "#FFFFFF1A"
+Hyperlink = "#ffffff"
+ListHeader = "#ffffff0D"
+PageHeader = "#000000"
+Background = "#000000"
+ScrollBar = "#FFFFFF1A"
+Button = "#000000"
+DisabledButton = "#000000"
+Separator = "#FFFFFF1A"
+Foreground = "#FFFFFF"
+Hover = "#1A1A1A"
+  ```
+</details>
+
+AMOLED Dark
+:-------------------------:
+![amoled-dark](https://github.com/user-attachments/assets/e7551233-57e1-4422-8011-6b351c9bc7c6)
+
+
