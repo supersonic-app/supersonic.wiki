@@ -362,4 +362,48 @@ AMOLED Dark
 :-------------------------:
 ![amoled-dark](https://github.com/user-attachments/assets/e7551233-57e1-4422-8011-6b351c9bc7c6)
 
+#### Catppuccin Mocha (mauve) theme
+<details>
+  <summary>catppuccin.toml</summary>
 
+  ```toml
+[SupersonicTheme]
+Name = "Catppuccin"
+Version = "0.2"
+SupportsDark = true
+SupportsLight = false
+
+[DarkColors]
+ListHeader = "#313244"
+PageBackground = "#1e1e2e"
+PageHeader = "#181825"
+Background = "#181825"
+MenuBackground = "#181825"
+OverlayBackground = "#313244"
+ScrollBar = "#45475a"
+Shadow = "#11111b"
+Button = "#313244"
+DisabledButton = "#181825"
+Disabled = "#6c7086"
+Hover = "#585b70"
+Focus = "#585b70"
+InputBackground = "#313244"
+Placeholder = "#7f849c"
+InputBorder = "#6c7086"
+Foreground = "#cdd6f4"
+Hyperlink = "#89b4fa"
+Success = "#a6e3a1"
+Warning = "#f9e2af"
+Error = "#f38ba8"
+Selection = "#6c7086"
+Separator = "#6c7086"
+
+# accent colour (mauve)
+Primary = "#cba6f7"
+Pressed = "#cba6f7"
+  ```
+</details>
+
+Catppuccin Mocha (mauve) Dark
+:-------------------------:
+![catppuccin-mocha](https://github.com/user-attachments/assets/75e9a783-fe43-4fb6-aee6-a3a69346b44e)
