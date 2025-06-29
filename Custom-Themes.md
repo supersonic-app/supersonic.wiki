@@ -407,3 +407,10 @@ Pressed = "#cba6f7"
 Catppuccin Mocha (mauve) Dark
 :-------------------------:
 ![catppuccin-mocha](https://github.com/user-attachments/assets/75e9a783-fe43-4fb6-aee6-a3a69346b44e)
+
+#### [Catppuccin](https://github.com/catppuccin/supersonic) for Supersonic
+🎧 Soothing pastel theme for Supersonic
+
+Catppuccin
+:-------------------------:
+![catpuccin-supersonic](https://github.com/catppuccin/supersonic/blob/main/assets/preview.webp)
