@@ -369,3 +369,47 @@ AMOLED Dark
 Catppuccin
 :-------------------------:
 ![catpuccin-supersonic](https://github.com/catppuccin/supersonic/blob/main/assets/preview.webp)
+
+#### base16 Ashes
+[base16 Ashes](https://emacsthemes.com/themes/base16-ashes) ported to Supersonic by [michaelScopic](https://github.com/michaelScopic)
+
+<details>
+  <summary>base16-Ashes.toml</summary>
+
+  ```toml
+[SupersonicTheme]
+Name          = "Base16 Ashes"
+Version       = "0.2"
+SupportsDark  = true
+SupportsLight = false
+
+[DarkColors]
+ListHeader        = "#393f45"
+PageBackground    = "#1c2023"
+PageHeader        = "#1c2023"
+Background        = "#1c2023"
+Button            = "#393f45"
+DisabledButton    = "#747c84"
+Disabled          = "#c7ccd1"
+Error             = "#C01C28"
+Focus             = "#959faa"
+Foreground        = "#f3f4f5"
+Hyperlink         = "#95aec7"
+InputBackground   = "#1c2023"
+InputBorder       = "#ae95c7"
+MenuBackground    = "#1c2023"
+OverlayBackground = "#393f45"
+Placeholder       = "#393f45"
+Pressed           = "#c0dfff"
+Primary           = "#ae95c7"
+ScrollBar         = "#393f45"
+Selection         = "#393f45AA"
+Separator         = "#ae95c7"
+Warning           = "#ffffc0"
+  ```
+  Font used in pictures: [UbuntuMono Nerd Font](https://nerdfonts.com/font-downloads)
+</details>
+
+Home page                  | Album view                | Now Playing
+:-------------------------:|:-------------------------:|:-------------------------:
+![base16-Ashes Home page](https://github.com/user-attachments/assets/3365b775-8e3c-4bd4-9e46-5416cec6701f)|![base16-Ashes Album view](https://github.com/user-attachments/assets/7d60a949-7d50-46f6-9cf3-d3337370c23c)|![base16-Ashes Now Playing](https://github.com/user-attachments/assets/32c92fe4-794a-4f0c-a0dd-e418586e5f6f)
