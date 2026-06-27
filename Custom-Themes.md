@@ -413,3 +413,39 @@ Warning           = "#ffffc0"
 Home page                  | Album view                | Now Playing
 :-------------------------:|:-------------------------:|:-------------------------:
 ![base16-Ashes Home page](https://github.com/user-attachments/assets/3365b775-8e3c-4bd4-9e46-5416cec6701f)|![base16-Ashes Album view](https://github.com/user-attachments/assets/7d60a949-7d50-46f6-9cf3-d3337370c23c)|![base16-Ashes Now Playing](https://github.com/user-attachments/assets/32c92fe4-794a-4f0c-a0dd-e418586e5f6f)
+
+### More Orange
+
+Added a bit of orange flavor. Only supports dark theme.
+
+```toml
+[SupersonicTheme]
+Name = "More Orange"
+Version = "0.2"
+SupportsDark = true
+SupportsLight = false
+
+[DarkColors]
+ListHeader        = "#393f45"
+PageBackground    = "#1c2023"
+PageHeader        = "#1c2023"
+Background        = "#1c2023"
+Button            = "#393f45"
+DisabledButton    = "#747c84"
+Disabled          = "#c7ccd1"
+Error             = "#C01C28"
+Focus             = "#959faa"
+Foreground        = "#f3f4f5"
+Hyperlink         = "#FF8C00"
+InputBackground   = "#1c2023"
+InputBorder       = "#FF8C00"
+MenuBackground    = "#1c2023"
+OverlayBackground = "#393f45"
+Placeholder       = "#393f45"
+Pressed           = "#c0dfff"
+Primary           = "#FF8C00"
+ScrollBar         = "#393f45"
+Selection         = "#393f45AA"
+Separator         = "#FF8C00"
+Warning           = "#ffffc0"
+```
