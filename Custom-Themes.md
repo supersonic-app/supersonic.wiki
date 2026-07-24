@@ -418,6 +418,8 @@ Home page                  | Album view                | Now Playing
 
 Added a bit of orange flavor. Only supports dark theme.
 
+<details>
+<summary>moreorange.toml</summary>
 ```toml
 [SupersonicTheme]
 Name = "More Orange"
@@ -449,3 +451,4 @@ Selection         = "#393f45AA"
 Separator         = "#FF8C00"
 Warning           = "#ffffc0"
 ```
+</details>
