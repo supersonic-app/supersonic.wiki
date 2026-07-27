@@ -420,6 +420,7 @@ Added a bit of orange flavor. Only supports dark theme.
 
 <details>
 <summary>moreorange.toml</summary>
+
 ```toml
 [SupersonicTheme]
 Name = "More Orange"
