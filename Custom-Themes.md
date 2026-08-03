@@ -457,6 +457,7 @@ Warning           = "#ffffc0"
 #### [Matugen](https://github.com/InioX/matugen) template for Supersonic
 <details>
 <summary> config.toml extract for Matugen </summary>
+
 ```toml
 [templates.supersonic]
 input_path = "templates/adaptative-supersonic.toml"
