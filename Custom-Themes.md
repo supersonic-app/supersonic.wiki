@@ -455,6 +455,17 @@ Warning           = "#ffffc0"
 </details>
 
 #### [Matugen](https://github.com/InioX/matugen) template for Supersonic
+<details>
+<summary> config.toml extract for Matugen </summary>
+```toml
+[templates.supersonic]
+input_path = "templates/adaptative-supersonic.toml"
+output_path = "~/.dotfiles/supersonic/themes/adaptative-supersonic.toml"
+post_hook = "killall supersonic-desktop && supersonic-desktop --start-minimized &"
+```
+
+This post_hook is the only way I found to reload the theme :(
+</details>
 
 <details>
 <summary>supersonic-matugen.toml</summary>
