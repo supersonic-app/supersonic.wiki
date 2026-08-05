@@ -474,6 +474,7 @@ This post_hook is the only way I found to reload the theme :(
 ```toml
 [SupersonicTheme]
 Name = "Matugen integration for Supersonic"
+Version = "0.2"
 SupportsDark = true
 SupportsLight = false
 
