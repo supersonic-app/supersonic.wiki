@@ -514,3 +514,13 @@ Warning = "#E5C890FF"
 Matugen for Supersonic
 :-------------------------:
 ![matugen-supersonic](https://github.com/user-attachments/assets/d647b7d6-cc89-4643-ac4b-8a0f238c788f)
+
+
+
+
+#### [Windows 98](https://github.com/bbrks/supersonic-theme-win98) for Supersonic
+:window: Windows 98 theme for Supersonic
+
+Windows 98 (Light)
+:-------------------------:
+![supersonic-theme-win98](https://github.com/bbrks/supersonic-theme-win98/blob/main/screenshot.png?raw=true)
