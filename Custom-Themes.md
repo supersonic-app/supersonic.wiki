@@ -525,6 +525,10 @@ Windows 98 (Light)
 :-------------------------:
 ![supersonic-theme-win98](https://github.com/bbrks/supersonic-theme-win98/blob/main/screenshot.png?raw=true)
 
+
+
+
+Spotify Dark
 #### Spotify Dark theme by [jameslashmar](https://github.com/jameslashmar)
 Black window chrome, #121212 panels, white text and Spotify's green (#1ED760) accent. Dark only.
 <details>
@@ -571,4 +575,7 @@ Warning = "#FFA42B"
 Success = "#1ED760"
   ```
 </details>
-<img width="1557" height="940" alt="image" src="https://github.com/user-attachments/assets/bffaa2d8-9047-4d29-a9fb-fcac63874d62" />
+
+:-------------------------:
+![spotify-dark](https://github.com/user-attachments/assets/bffaa2d8-9047-4d29-a9fb-fcac63874d62)
+
