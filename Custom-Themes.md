@@ -524,3 +524,50 @@ Matugen for Supersonic
 Windows 98 (Light)
 :-------------------------:
 ![supersonic-theme-win98](https://github.com/bbrks/supersonic-theme-win98/blob/main/screenshot.png?raw=true)
+
+#### Spotify Dark theme by [jameslashmar](https://github.com/jameslashmar)
+Black window chrome, #121212 panels, white text and Spotify's green (#1ED760) accent. Dark only.
+<details>
+  <summary>spotify-dark.toml</summary>
+
+  ```toml
+# Spotify-style dark theme for Supersonic (theme syntax 0.2). Colours only: Supersonic themes
+# cannot change fonts, corner radius or sizes, and the page header is one flat colour (Spotify
+# tints it from the album cover; Supersonic can't).
+# Palette: black window chrome, #121212 panels, #1F1F1F / #282828 raised surfaces, white text,
+# #B3B3B3 secondary text, green #1ED760 accent.
+
+[SupersonicTheme]
+Name = "Spotify Dark"
+Version = "0.2"
+SupportsDark = true
+SupportsLight = false
+
+[DarkColors]
+Background = "#000000"         # window chrome around the panels, player bar
+PageBackground = "#121212"     # the main panels
+PageHeader = "#1F1F1F"         # block behind album, artist and playlist headers
+ListHeader = "#181818"         # the "# Title Time" row of track lists
+Foreground = "#FFFFFF"
+Placeholder = "#B3B3B3"
+Disabled = "#FFFFFF4D"
+Primary = "#1ED760"            # play button, sliders, highlights
+Hyperlink = "#FFFFFF"
+Button = "#1F1F1F"
+DisabledButton = "#1A1A1A"
+Hover = "#FFFFFF1A"
+Pressed = "#FFFFFF26"
+Selection = "#FFFFFF33"
+Focus = "#1ED76080"
+InputBackground = "#1F1F1F"
+InputBorder = "#FFFFFF1A"
+MenuBackground = "#282828"
+OverlayBackground = "#282828"
+ScrollBar = "#FFFFFF4D"
+Separator = "#FFFFFF1A"
+Shadow = "#00000099"
+Error = "#F15E6C"
+Warning = "#FFA42B"
+Success = "#1ED760"
+  ```
+</details>
